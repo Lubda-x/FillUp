@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3F414A;
+}
+
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 455px;
+    margin-top: 5em;
+    border-radius: 40px;
+    background-color: #303239;
+    box-shadow: -12px 11px 33px #5c5656, 9px 6px 4px #151515b5;
+}
+
+
+.space{
+    width: 197px;
+    height: 367px;
+    border: 5px black solid;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: last baseline;
+
+}
+
+
+.guage{
+    transition: 0.3s;
+    transition-timing-function: ease-out;
+    width: 192px;
+    height: 63px;
+    display: flex;
+    
+    align-items: first baseline;
+    background-color: #FF69FF;
+    /* rotate: 180deg; */
+    border-radius: 32px;
+    box-shadow: 0px 0px 41px 25px #ff69ffa8;
+    animation: guage 2s alternate infinite ease-in-out;
+}
+
+/* h1 = 63 h2 = 357 */
+.btns{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    gap: 50px;
+    margin-left: 31em;
+    margin-top: 3em;
+}
+
+.btn1,.btn3{
+    transition: 0.3s;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    
+}
+
+.btn1{
+    background-color: #FFA626;
+}
+
+
+
+
+
+.btn2{
+    transition: 0.3s;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #46C8FF;
+
+}
+
+.btn3{
+    background-color: #FFA626;
+}
+
+.btn1:hover{
+    scale: 115%;
+    box-shadow: 0px -1px 19px 4px #ffa626;
+}
+.btn2:hover{
+    scale: 115%;
+    box-shadow: 0px -1px 19px 4px #46C8FF;
+}
+.btn3:hover{
+    scale: 115%;
+    box-shadow: 0px -1px 19px 4px #ffa626;
+}
+
+.wave1 {
+    width: 217px;
+    margin-top: -16px;
+    margin-left: -25px;
+    opacity: 70%;
+    animation: wave1 2s alternate infinite ;
+}
+.wave2 {
+    opacity: 50%;
+    width: 217px;
+    margin-top: -39px;
+    margin-left: -182px;
+    animation: wave2 2.5s alternate infinite ;
+}
+
+.wave3{
+    position: relative;
+    width: 217px;
+    opacity: 50%;
+    margin-top: -33px;
+    margin-left: -288px;
+    animation: wave3 3s alternate infinite;
+
+}
+.wave4{
+    position: relative;
+    width: 217px;
+    opacity: 50%;
+    margin-top: -33px;
+    margin-left: -288px;
+    animation: wave3 3.5s alternate infinite;
+
+}
+
+
+
+@keyframes wave1{
+    0%{
+        transform: translate(-100px, 500px);
+    }
+
+    100%{
+        transform: translate(100px, -500px);
+    }
+}
+@keyframes wave2{
+    0%{
+        transform: translateX(-80px);
+    }
+
+    100%{
+        transform: translateX(100px);
+    }
+}
+@keyframes wave3{
+    0%{
+        transform: translateX(-50px);
+    }
+
+    100%{
+        transform: translateX(100px);
+    }
+}
+@keyframes wave1{
+    0%{
+        transform: translateX(0px);
+    }
+
+    100%{
+        transform: translateX(100px);
+    }
+}
+@keyframes wave4{
+    0%{
+        transform: translateX(-50px);
+    }
+
+    100%{
+        transform: translateX(100px);
+    }
+}
+@keyframes wave1{
+    0%{
+        transform: translateX(0px);
+    }
+
+    100%{
+        transform: translateX(100px);
+    }
+}
+
+/* @keyframes guage{
+    0%{
+        height: 63px;
+    }
+    100%{
+        height: 83px;
+    }
+} */
+
+
+
+.fifty{
+    font-size: 150px;
+    margin-top: 1000px;
+    font-weight: bold;
+    -webkit-text-stroke: red 5px;
+    
+}
+
+/* .fifty::after{
+    content: '50%';
+    margin-left: -300px;
+    font-size: 140px;
+    -webkit-text-stroke: rgb(195, 255, 0) 5px;
+} */
